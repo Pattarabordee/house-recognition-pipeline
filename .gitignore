@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+
+# Model weights & training outputs
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npy
+
+# Dataset images (too large for git — store separately)
+train/
+test/
+
+# Documents
+*.pdf
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
